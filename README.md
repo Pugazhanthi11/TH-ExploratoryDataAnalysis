@@ -1,4 +1,4 @@
-# Data Science
+# Exploratory DataAnalysis
 
 For this, I performed Exploratory Data Analysis (EDA) on the cleaned COVID-19 dataset from the previous task.
 
